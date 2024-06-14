@@ -6,4 +6,9 @@
 
 ## RP2040
 
+<b>Programmiersprache:</b> MicroPython <br>
+
+## STM32
+
+
 
